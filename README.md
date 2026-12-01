@@ -3,7 +3,7 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/spatie/laravel-dashboard-twitter-tile.svg?style=flat-square)](https://packagist.org/packages/spatie/laravel-dashboard-twitter-tile)
 [![Total Downloads](https://img.shields.io/packagist/dt/spatie/laravel-dashboard-twitter-tile.svg?style=flat-square)](https://packagist.org/packages/spatie/laravel-dashboard-twitter-tile)
 
-This tile can used on the [Laravel Dashboard](https://docs.spatie.be/laravel-dashboard) to display Twitter mentions.
+This tile can used on the [Laravel Dashboard](https://spatie.be/docs/laravel-dashboard) to display Twitter mentions.
 
 ## Support us
 
@@ -15,7 +15,7 @@ We highly appreciate you sending us a postcard from your hometown, mentioning wh
 
 ## Documentation
 
-All documentation is available [on our documentation site](https://docs.spatie.be/laravel-dashboard).
+All documentation is available [on our documentation site](https://spatie.be/docs/laravel-dashboard).
 
 ## Testing
 
